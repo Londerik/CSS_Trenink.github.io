@@ -1,0 +1,144 @@
+
+h1 {
+  background: blue;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin: 10px;
+}
+
+h2 {
+  font-family: 'Open Sans', 'Helvetica Neue', Arial, sans-serif;
+  color: grey;
+  text-align: left;
+  font-size: 1.5em;
+}
+
+h3 {
+  background-color: rgb(0, 200, 100);
+  color: white;
+  font-weight: bold;
+  margin: 10px;
+  text-align: center;
+}
+
+p {
+  color: #333;
+  line-height: 1.6;
+  padding: 10px;
+}
+
+li {
+  line-height: 0.9em;
+  text-align: left;
+  margin-top: 8px;
+}
+
+
+table {
+  width: 100%;
+  border: 1px solid grey;
+  border-collapse: collapse;
+}
+
+th {
+  background: LightGray;
+  font-weight: bold;
+  text-align: center;
+  padding: 10px;
+}
+ 
+td {
+  padding: 8px;
+  text-align: left;
+  border-bottom: 1px solid gray;
+}
+
+td[data-grade="1"] {
+  color: green;
+  font-weight: bold;
+}
+
+tr:nth-child(even) {
+  background-color: rgb(240, 255, 240);
+}
+
+tbody tr:hover {
+  background: LightYellow;
+  cursor:pointer;
+}
+
+
+.profil {
+  background: rgb(245, 245, 255);
+  max-width: 400px;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgb(211,211,211);
+  transition: 0.3s;
+  margin: auto;
+}
+
+.profil:hover {
+  transform: scale(105%);
+  box-shadow: 0 6px 10px Gray;
+}
+
+button {
+  color: white;
+  background: DarkBlue;
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: blue;
+  transform: scale(1.2,1.2);
+}
+
+.panel {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  margin: auto;
+  justify-content: center;
+  background: #f9f9f9;
+  border: 1px solid grey;
+  border-radius: 8px;
+  padding: 20px;
+  max-width: 700px;
+  border-top: 20px;
+  border-bottom: 20px;
+}
+
+.ikona {
+  font-size: 40px;
+  border: none;
+}
+
+.text {
+  width: max-content;
+  max-width: 100%
+}
+
+.text p {
+  color: Gray;
+  line-height: 1.5;
+  max-height: 120px;
+  overflow: auto;
+}
+
+@media (max-width: 600px) {
+  .panel {
+    flex-direction: column;
+    justify-content: flex-start;
+  }
+
+  .ikona {
+    margin: auto;
+    padding-bottom: 10px;
+  }
+}
